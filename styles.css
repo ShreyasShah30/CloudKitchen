@@ -20,10 +20,10 @@
     color: white;
 }
 
-.slide1 { background-image: url('assets/hd_bg1.jpg'); animation-delay: 0s; }
-.slide2 { background-image: url('assets/hd_bg2.jpg'); animation-delay: 5s; }
-.slide3 { background-image: url('assets/hd_bg3.jpg'); animation-delay: 9s; }
-.slide4 { background-image: url('assets/hd_bg4.jpg'); animation-delay: 13s; }
+.slide1 { background-image: url('https://ik.imagekit.io/m7sqnoipy/assets/hd_bg1.jpg?updatedAt=1755944878697'); animation-delay: 0s; }
+.slide2 { background-image: url('https://ik.imagekit.io/m7sqnoipy/assets/hd_bg2.jpg?updatedAt=1755944878692'); animation-delay: 5s; }
+.slide3 { background-image: url('https://ik.imagekit.io/m7sqnoipy/assets/hd_bg3.jpg?updatedAt=1755944878506'); animation-delay: 9s; }
+.slide4 { background-image: url('https://ik.imagekit.io/m7sqnoipy/assets/hd_bg4.jpg?updatedAt=1755944884328'); animation-delay: 13s; }
 
 @keyframes fade {
     0%, 100%   { opacity: 0; }
