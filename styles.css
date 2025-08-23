@@ -56,6 +56,12 @@
     z-index: 999;
 }
 
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px; /* Just above WhatsApp */
+    z-index: 999;
+}
+
 .pureveg-img {
     width: 30px;
     height: 30px;
