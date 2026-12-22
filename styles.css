@@ -13,11 +13,52 @@
 }
 
 .hero {
-    min-height: 100vh;
-    background-color: #343a40;
-    padding-top: 100px; /* Adjust if navbar height is different */
-    position: relative;
+    min-height: 780px !important;
+    padding-top: 120px;
+    background-color: var(--primary-dark);
+}
+
+.hero .overlay {
+    background: linear-gradient(
+        90deg,
+        rgba(12, 35, 27, 0.92),
+        rgba(15, 39, 30, 0.78),
+        rgba(15, 39, 30, 0.50)
+    ) !important;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 5vw, 68px);
+    font-weight: 800;
+    line-height: 1.15;
     color: white;
+}
+
+.hero h5 {
+    color: var(--gold) !important;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 17px;
+}
+
+.hero p {
+    color: rgba(255,255,255,0.85);
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.hero .btn {
+    background: var(--accent) !important;
+    color: white !important;
+    border-radius: 50px;
+    padding: 14px 30px;
+    font-weight: 700;
+    border: none;
+    transition: 0.3s ease;
+}
+
+.hero .btn:hover {
+    background: #BD5835 !important;
+    transform: translateY(-3px);
 }
 
 .slide1 { background-image: url('https://ik.imagekit.io/m7sqnoipy/assets/hd_bg1.jpg?updatedAt=1755944878697'); animation-delay: 0s; }
@@ -341,4 +382,212 @@ footer a.text-decoration-none:hover {
 
 .form-check-input:focus {
     box-shadow: 0 0 2px #000;
+}
+
+:root {
+    --primary: #173F32;
+    --primary-dark: #102D25;
+    --accent: #D96B42;
+    --gold: #E6AD55;
+    --background: #FBF8F1;
+    --secondary-bg: #EAF1E8;
+    --text: #24332D;
+    --muted: #68756E;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: var(--background) !important;
+    color: var(--text);
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Playfair Display', serif;
+}
+
+.site-navbar {
+    background: rgba(23, 63, 50, 0.97) !important;
+    padding: 12px 0;
+    min-height: 80px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+    backdrop-filter: blur(12px);
+}
+
+.site-navbar .navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.site-navbar .nav-link {
+    color: rgba(255,255,255,0.85) !important;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 12px !important;
+    transition: 0.3s ease;
+}
+
+.site-navbar .nav-link:hover {
+    color: var(--gold) !important;
+}
+
+.services-section {
+    background: var(--background);
+    padding: 70px 0;
+}
+
+.service-card {
+    padding: 25px;
+}
+
+.service-card > img {
+    width: 130px !important;
+    height: 130px !important;
+    object-fit: contain;
+}
+
+.service-card {
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+.service-card h5 {
+    color: var(--primary);
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.service-card p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.trust-section {
+    background: var(--secondary-bg);
+    padding: 55px 0 !important;
+}
+
+.trust-section h5 {
+    color: var(--primary);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 800;
+}
+
+.trust-section i {
+    color: var(--primary) !important;
+}
+
+.service-box {
+    height: 100%;
+    padding: 35px 25px;
+    background: white;
+    border: 1px solid #eeeae1;
+    border-radius: 22px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.04);
+    transition: all 0.3s ease;
+}
+
+.service-box:hover {
+    box-shadow: 0 15px 40px rgba(23,63,50,0.12);
+    transform: translateY(-5px);
+}
+
+#enquiryForm {
+    background: white;
+    padding: 30px;
+    border-radius: 22px;
+    border: 1px solid #E8E7DF;
+    box-shadow: 0 12px 35px rgba(23,63,50,0.07);
+}
+
+#enquiryForm .form-control,
+#enquiryForm .form-select {
+    min-height: 52px;
+    border-radius: 12px;
+    border: 1px solid #DFE4DD;
+    padding: 12px 15px;
+}
+
+#enquiryForm .form-control:focus,
+#enquiryForm .form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(23,63,50,0.10);
+}
+
+#enquiryForm button {
+    background: var(--accent) !important;
+    color: white !important;
+    border: none;
+    border-radius: 50px;
+    padding: 12px 30px;
+    font-weight: 700;
+}
+
+.site-footer {
+    background: var(--primary-dark) !important;
+    color: white;
+}
+
+.site-footer h5 {
+    color: var(--gold) !important;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 800;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.site-footer p,
+.site-footer li {
+    color: rgba(255,255,255,0.75);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.site-footer a {
+    color: rgba(255,255,255,0.85) !important;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: var(--gold) !important;
+}
+
+@media (max-width: 767px) {
+
+    .hero {
+        min-height: auto !important;
+        padding: 120px 0 60px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .service-card {
+        margin-bottom: 15px;
+    }
+
+    .testimonial-card {
+        height: auto;
+        min-height: 350px;
+        margin: 0 40px;
+    }
+
+    #enquiryForm {
+        padding: 20px;
+    }
+
+    .site-navbar .navbar-brand {
+        font-family: 'Playfair Display', serif;
+        font-size: 16px;
+        font-weight: 700;
+    }
+
 }
