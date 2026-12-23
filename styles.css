@@ -364,6 +364,12 @@ footer a.text-decoration-none:hover {
     text-decoration: underline !important;
 }
 
+.footer-heart {
+    color: #ff4d4d;
+    margin: 0 3px;
+    font-size: 0.9em;
+}
+
 .text-hover-underline:hover {
     text-decoration: underline !important;
 }
@@ -590,4 +596,1098 @@ h1, h2, h3, h4, h5 {
         font-weight: 700;
     }
 
+}
+
+/* =========================================
+   ABOUT PAGE ONLY
+   Do not use these styles on other pages.
+   ========================================= */
+
+/* =========================================
+   DHUNKEE - ABOUT US PAGE
+   ========================================= */
+
+.about-page {
+    --about-green: #173f32;
+    --about-green-dark: #102d25;
+    --about-green-soft: #eaf1e8;
+    --about-cream: #fbf8f1;
+    --about-terracotta: #d96b42;
+    --about-gold: #e6ad55;
+    --about-text: #26352e;
+    --about-muted: #718078;
+
+    font-family: 'DM Sans', sans-serif;
+    color: var(--about-text);
+    background: #fff;
+    overflow-x: hidden;
+}
+
+.about-page h1,
+.about-page h2,
+.about-page h3,
+.about-page h4 {
+    font-family: 'Playfair Display', serif;
+}
+
+.about-page p {
+    line-height: 1.85;
+}
+
+
+/* NAVBAR */
+
+.about-navbar {
+    background: rgba(16, 45, 37, 0.97);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 12px 0;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+}
+
+.about-navbar .container {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+.about-navbar .navbar-brand {
+    color: #fff;
+    font-size: 1.15rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin-right: 20px;
+    white-space: nowrap;
+}
+
+.about-navbar .brand-light {
+    font-weight: 500;
+}
+
+.about-navbar .brand-logo {
+    width: 43px;
+    height: 43px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-right: 10px;
+    border: 2px solid rgba(255,255,255,0.7);
+}
+
+.about-navbar .nav-link {
+    color: rgba(255,255,255,0.78);
+    font-size: 0.87rem;
+    font-weight: 600;
+    padding: 10px 11px !important;
+    transition: color 0.25s ease;
+}
+
+.about-navbar .nav-link:hover,
+.about-navbar .nav-link.active {
+    color: var(--about-gold);
+}
+
+.about-navbar .nav-link.active {
+    position: relative;
+}
+
+.about-navbar .nav-link.active::after {
+    content: "";
+    position: absolute;
+    bottom: 3px;
+    left: 11px;
+    right: 11px;
+    height: 2px;
+    background: var(--about-gold);
+    border-radius: 5px;
+}
+
+.about-navbar .navbar-toggler {
+    flex: 0 0 auto;
+    border: 1px solid rgba(255,255,255,0.35);
+    padding: 6px 9px;
+}
+
+.about-navbar .navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.pure-veg-nav {
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.pure-veg-nav img {
+    width: 22px;
+    height: 22px;
+    margin-right: 7px;
+}
+
+
+/* HERO */
+
+.about-hero {
+    min-height: 570px;
+    height: 72vh;
+    max-height: 720px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    background:
+        linear-gradient(90deg, rgba(12, 35, 27, 0.88), rgba(12, 35, 27, 0.50)),
+        url('https://ik.imagekit.io/m7sqnoipy/assets/hd_bg2.jpg?updatedAt=1755944878692')
+        center 55% / cover no-repeat;
+    margin-top: 0;
+}
+
+.about-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(16,45,37,0.45),
+        transparent 55%,
+        rgba(16,45,37,0.18)
+    );
+}
+
+.about-hero-content {
+    position: relative;
+    z-index: 1;
+    padding-top: 70px;
+}
+
+.about-eyebrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: var(--about-gold);
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 4px;
+    margin-bottom: 24px;
+}
+
+.about-eyebrow span {
+    width: 32px;
+    height: 1px;
+    background: var(--about-gold);
+}
+
+.about-hero h1 {
+    font-size: clamp(3rem, 6vw, 5.5rem);
+    line-height: 1.08;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    margin-bottom: 22px;
+}
+
+.about-hero h1 em {
+    color: #f2c77e;
+    font-weight: 600;
+}
+
+.about-hero-content > p {
+    font-size: 1.1rem;
+    color: rgba(255,255,255,0.86);
+    letter-spacing: 0.4px;
+}
+
+.about-scroll-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    border: 1px solid rgba(255,255,255,0.55);
+    border-radius: 50%;
+    color: #fff;
+    text-decoration: none;
+    margin-top: 38px;
+    transition: all 0.25s ease;
+}
+
+.about-scroll-link:hover {
+    color: var(--about-green-dark);
+    background: var(--about-gold);
+    border-color: var(--about-gold);
+    transform: translateY(4px);
+}
+
+
+/* COMMON SECTION STYLES */
+
+.section-space {
+    padding: 105px 0;
+}
+
+.section-intro {
+    max-width: 720px;
+    margin: 0 auto 65px;
+}
+
+.section-kicker {
+    display: inline-block;
+    color: var(--about-terracotta);
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 17px;
+}
+
+.section-intro h2,
+.belief-content h2 {
+    color: var(--about-green-dark);
+    font-size: clamp(2.1rem, 4vw, 3.3rem);
+    line-height: 1.2;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.section-intro h2 em,
+.belief-content h2 em {
+    color: var(--about-terracotta);
+    font-weight: 600;
+}
+
+.section-intro p {
+    color: var(--about-muted);
+    font-size: 1rem;
+    max-width: 620px;
+    margin: 0 auto;
+}
+
+
+/* STORY */
+
+.about-story-section {
+    background:
+        radial-gradient(circle at 0% 20%, rgba(234,241,232,0.7), transparent 27%),
+        #fff;
+}
+
+.story-block {
+    margin-bottom: 100px;
+}
+
+.story-block:last-child {
+    margin-bottom: 0;
+}
+
+.story-copy {
+    max-width: 650px;
+}
+
+.story-year {
+    display: inline-block;
+    color: var(--about-terracotta);
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    margin-bottom: 17px;
+}
+
+.story-copy h3 {
+    color: var(--about-green);
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    line-height: 1.25;
+    margin-bottom: 25px;
+}
+
+.story-copy p {
+    color: #58675f;
+    font-size: 0.98rem;
+    font-weight: 500;
+    margin-bottom: 17px;
+}
+
+.story-copy p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* FOUNDER PROFILES */
+
+.founder-feature-card {
+    max-width: 390px;
+    margin: 0 auto;
+    padding: 25px 25px 28px;
+    background: var(--about-cream);
+    border: 1px solid rgba(23,63,50,0.07);
+    border-radius: 180px 180px 20px 20px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 18px 55px rgba(23,63,50,0.08);
+}
+
+.founder-image-wrap {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    position: relative;
+    margin: 0 auto 23px;
+}
+
+.founder-image-wrap img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 7px solid #fff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.10);
+}
+
+.founder-image-accent {
+    position: absolute;
+    z-index: 0;
+    inset: -8px 8px 8px -8px;
+    border: 2px solid var(--about-gold);
+    border-radius: 50%;
+}
+
+.founder-caption .founder-role {
+    display: block;
+    color: var(--about-terracotta);
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+    margin-bottom: 8px;
+}
+
+.founder-caption h4 {
+    color: var(--about-green);
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+
+.founder-caption p {
+    color: var(--about-muted);
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.founder-feature-card-secondary {
+    background: var(--about-green-soft);
+}
+
+
+/* VALUES STRIP */
+
+.about-values-strip {
+    padding: 65px 0;
+    background: var(--about-green);
+    color: #fff;
+}
+
+.value-item {
+    padding: 10px 8px;
+}
+
+.value-icon {
+    width: 57px;
+    height: 57px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 17px;
+    color: var(--about-gold);
+    border: 1px solid rgba(230,173,85,0.45);
+    border-radius: 50%;
+    font-size: 1.35rem;
+}
+
+.value-item h5 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.98rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.value-item p {
+    color: rgba(255,255,255,0.68);
+    font-size: 0.8rem;
+    margin: 0;
+}
+
+
+/* SERVICE CARDS */
+
+.about-services-section {
+    background: var(--about-cream);
+}
+
+.about-service-card {
+    display: block;
+    height: 100%;
+    overflow: hidden;
+    color: inherit;
+    text-decoration: none;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(28,54,43,0.07);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.about-service-card:hover {
+    transform: translateY(-9px);
+    color: inherit;
+    box-shadow: 0 20px 45px rgba(28,54,43,0.14);
+}
+
+.service-image {
+    height: 245px;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, rgba(12,35,27,0.30), transparent 55%);
+}
+
+.service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.about-service-card:hover .service-image img {
+    transform: scale(1.07);
+}
+
+.service-number {
+    position: absolute;
+    z-index: 1;
+    top: 17px;
+    left: 18px;
+    width: 39px;
+    height: 39px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: var(--about-green-dark);
+    background: #fff;
+    font-size: 0.78rem;
+    font-weight: 800;
+}
+
+.service-card-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 25px 23px 27px;
+}
+
+.service-label {
+    display: block;
+    color: var(--about-terracotta);
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 9px;
+}
+
+.service-card-content h3 {
+    color: var(--about-green);
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.service-card-content p {
+    color: var(--about-muted);
+    font-size: 0.87rem;
+    margin: 0;
+    line-height: 1.65;
+}
+
+.service-arrow {
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--about-green);
+    background: var(--about-green-soft);
+    border-radius: 50%;
+    transition: all 0.25s ease;
+}
+
+.about-service-card:hover .service-arrow {
+    color: #fff;
+    background: var(--about-terracotta);
+    transform: rotate(45deg);
+}
+
+
+/* CLOSING BELIEF SECTION */
+
+.about-belief-section {
+    position: relative;
+    overflow: hidden;
+    padding: 105px 0;
+    background:
+        radial-gradient(circle at 10% 15%, rgba(230,173,85,0.10), transparent 30%),
+        radial-gradient(circle at 90% 85%, rgba(230,173,85,0.09), transparent 30%),
+        var(--about-green-dark);
+    color: #fff;
+}
+
+.belief-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.belief-content .section-kicker {
+    color: var(--about-gold);
+}
+
+.belief-content h2 {
+    color: #fff;
+}
+
+.belief-content h2 em {
+    color: var(--about-gold);
+}
+
+.belief-content > p {
+    max-width: 700px;
+    margin: 0 auto 35px;
+    color: rgba(255,255,255,0.76);
+    font-size: 1rem;
+}
+
+.belief-quote {
+    max-width: 720px;
+    margin: 0 auto 38px;
+    padding: 35px 35px 30px;
+    border: 1px solid rgba(230,173,85,0.35);
+    border-radius: 18px;
+    background: rgba(255,255,255,0.045);
+}
+
+.belief-quote > i {
+    display: block;
+    color: var(--about-gold);
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.belief-quote blockquote {
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.25rem, 3vw, 1.8rem);
+    font-style: italic;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.belief-quote > span {
+    color: var(--about-gold);
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+}
+
+.about-cta {
+    display: inline-flex;
+    align-items: center;
+    padding: 14px 25px;
+    border-radius: 50px;
+    color: var(--about-green-dark);
+    background: var(--about-gold);
+    font-size: 0.9rem;
+    font-weight: 800;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.about-cta:hover {
+    color: #fff;
+    background: var(--about-terracotta);
+    transform: translateY(-3px);
+}
+
+
+/* FLOATING BUTTONS */
+
+.about-page .whatsapp-float {
+    position: fixed;
+    z-index: 1000;
+    right: 22px;
+    bottom: 22px;
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    filter: drop-shadow(0 5px 12px rgba(0,0,0,0.2));
+    transition: transform 0.25s ease;
+}
+
+.about-page .whatsapp-float:hover {
+    transform: translateY(-4px) scale(1.04);
+}
+
+.about-page .whatsapp-float img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+}
+
+.about-page .pureveg-float {
+    position: fixed;
+    z-index: 999;
+    left: 14px;
+    bottom: 22px;
+    width: 39px;
+    height: 39px;
+    padding: 5px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 3px 14px rgba(0,0,0,0.14);
+}
+
+.about-page .pureveg-float img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+/* FOOTER */
+
+.about-footer {
+    padding: 75px 0 0;
+    color: rgba(255,255,255,0.78);
+    background: #102d25;
+}
+
+.footer-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    color: #fff;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-decoration: none;
+    margin-bottom: 18px;
+}
+
+.footer-brand img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid rgba(255,255,255,0.6);
+}
+
+.footer-description {
+    max-width: 260px;
+    color: rgba(255,255,255,0.63);
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.footer-heading {
+    color: var(--about-gold);
+    font-family: 'DM Sans', sans-serif !important;
+    font-size: 0.82rem;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    margin-bottom: 23px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a,
+.footer-contact-item a {
+    color: rgba(255,255,255,0.72);
+    font-size: 0.87rem;
+    line-height: 1.7;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover,
+.footer-contact-item a:hover {
+    color: var(--about-gold);
+}
+
+.footer-socials {
+    display: flex;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.footer-socials a {
+    width: 37px;
+    height: 37px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 50%;
+    color: #fff;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.footer-socials a:hover {
+    color: var(--about-green-dark);
+    background: var(--about-gold);
+    border-color: var(--about-gold);
+}
+
+.footer-contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 17px;
+}
+
+.footer-contact-item > i {
+    color: var(--about-gold);
+    font-size: 1rem;
+    margin-top: 3px;
+}
+
+.footer-contact-item > div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.footer-contact-item > div span {
+    color: rgba(255,255,255,0.5);
+    font-size: 0.76rem;
+}
+
+.business-hours {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.business-hours li {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.09);
+    color: rgba(255,255,255,0.72);
+    font-size: 0.83rem;
+}
+
+.business-hours li span:last-child {
+    color: #fff;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 55px;
+    padding: 22px 0;
+    border-top: 1px solid rgba(255,255,255,0.12);
+    color: rgba(255,255,255,0.55);
+    font-size: 0.78rem;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+.footer-bottom i {
+    color: var(--about-terracotta);
+    font-size: 0.72rem;
+}
+
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 991.98px) {
+    .about-navbar .navbar-collapse {
+        padding: 15px 0 8px;
+    }
+
+    .about-navbar .navbar-nav {
+        align-items: stretch !important;
+    }
+
+    .about-navbar .nav-link {
+        padding: 10px 4px !important;
+    }
+
+    .about-navbar .nav-link.active::after {
+        display: none;
+    }
+
+    .about-navbar .navbar-brand {
+        font-size: 1rem;
+        min-width: 0;
+    }
+
+    .about-navbar .brand-logo {
+        width: 38px;
+        height: 38px;
+    }
+
+    .about-hero {
+        height: 62vh;
+        min-height: 490px;
+    }
+
+    .section-space {
+        padding: 80px 0;
+    }
+
+    .section-intro {
+        margin-bottom: 50px;
+    }
+
+    .story-block {
+        margin-bottom: 75px;
+    }
+
+    .story-block-reverse {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    .story-copy {
+        max-width: 100%;
+    }
+
+    .founder-feature-card {
+        max-width: 340px;
+    }
+
+    .about-values-strip {
+        padding: 50px 0;
+    }
+
+    .about-footer {
+        padding-top: 60px;
+    }
+}
+
+
+@media (max-width: 575.98px) {
+    .about-navbar {
+        padding: 9px 0;
+    }
+
+    .about-navbar .navbar-brand {
+        font-size: clamp(0.82rem, 3.8vw, 1rem);
+        letter-spacing: -0.4px;
+    }
+
+    .about-navbar .brand-logo {
+        width: 34px;
+        height: 34px;
+        margin-right: 7px;
+    }
+
+    .about-navbar .navbar-toggler {
+        padding: 5px 7px;
+    }
+
+    .about-hero {
+        min-height: 510px;
+        height: 75vh;
+        background-position: 58% center;
+    }
+
+    .about-hero-content {
+        padding-top: 55px;
+    }
+
+    .about-hero h1 {
+        font-size: clamp(2.7rem, 11vw, 3.7rem);
+        letter-spacing: -1px;
+    }
+
+    .about-hero-content > p {
+        font-size: 0.95rem;
+        padding: 0 15px;
+    }
+
+    .about-eyebrow {
+        font-size: 0.68rem;
+        letter-spacing: 3px;
+    }
+
+    .section-space {
+        padding: 65px 0;
+    }
+
+    .section-intro {
+        margin-bottom: 40px;
+    }
+
+    .section-intro h2,
+    .belief-content h2 {
+        font-size: 2.15rem;
+    }
+
+    .section-intro p {
+        font-size: 0.9rem;
+        padding: 0 8px;
+    }
+
+    .story-block {
+        margin-bottom: 60px;
+    }
+
+    .story-copy h3 {
+        font-size: 1.8rem;
+    }
+
+    .story-copy p {
+        font-size: 0.92rem;
+        line-height: 1.8;
+    }
+
+    .founder-feature-card {
+        max-width: 290px;
+        padding: 20px 20px 23px;
+    }
+
+    .founder-caption h4 {
+        font-size: 1.55rem;
+    }
+
+    .about-values-strip {
+        padding: 40px 0;
+    }
+
+    .value-item {
+        padding: 8px 3px;
+    }
+
+    .value-icon {
+        width: 49px;
+        height: 49px;
+        font-size: 1.15rem;
+        margin-bottom: 12px;
+    }
+
+    .value-item h5 {
+        font-size: 0.85rem;
+    }
+
+    .value-item p {
+        font-size: 0.72rem;
+    }
+
+    .service-image {
+        height: 220px;
+    }
+
+    .service-card-content {
+        padding: 21px 19px;
+    }
+
+    .about-belief-section {
+        padding: 75px 0;
+    }
+
+    .belief-quote {
+        padding: 25px 20px;
+    }
+
+    .belief-content > p {
+        font-size: 0.92rem;
+    }
+
+    .about-page .whatsapp-float {
+        width: 52px;
+        height: 52px;
+        right: 14px;
+        bottom: 15px;
+    }
+
+    .about-page .whatsapp-float img {
+        width: 52px;
+        height: 52px;
+    }
+
+    .about-page .pureveg-float {
+        width: 35px;
+        height: 35px;
+        left: 12px;
+        bottom: 19px;
+    }
+
+    .about-footer {
+        padding-top: 50px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        margin-top: 35px;
+        padding: 20px 0;
+    }
+}
+
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .about-page *,
+    .about-page *::before,
+    .about-page *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+.about-page .founder-image-wrap {
+    width: 220px;
+    height: 220px;
+    aspect-ratio: 1 / 1;
+    flex: 0 0 220px;
+    border-radius: 50%;
+    overflow: hidden;
+    position: relative;
+    margin-inline: auto;
+}
+
+.about-page .founder-image-wrap img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
 }

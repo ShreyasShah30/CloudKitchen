@@ -10,10 +10,13 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
     <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Navbar -->
-    <nav class="navbar fixed-top navbar-expand-lg navbar-dark" style="background-color: #c76102;">
+    <nav class="navbar fixed-top navbar-expand-lg navbar-dark site-navbar">
         <div class="container">
             <a href="/"><img src="https://ik.imagekit.io/m7sqnoipy/assets/dhunkee_logo.png?updatedAt=1755944878555" alt="Dhunkee Logo" class="img-fluid" style="max-width: 50px; margin-right: 10px; border-radius: 50%;"></a>
             <a class="navbar-brand" href="/">Dhunkee Food & Catering</a>
@@ -105,52 +108,99 @@
     </div>
 
     <!-- Footer -->
-    <footer class="text-light py-5" style="background-color: #004e04;">
+    <footer class="site-footer about-footer">
         <div class="container">
-            <div class="row">
-                <!-- Quick Links -->
-                <div class="col-md-3 mb-4">
-                    <h5 style="color: #F77F00;">QUICK LINKS</h5>
-                    <ul class="list-unstyled">
-                        <li><a href="/about.html" class="text-white text-decoration-none">About us</a></li>
-                        <li><a href="/meals.html" class="text-white text-decoration-none">Meal Plan</a></li>
-                        <li><a href="/subscription.html" class="text-white text-decoration-none">Subscription</a></li>
-                        <li><a href="/legal.html" class="text-white text-decoration-none">Terms & Conditions</a></li>
-                        <li><a href="/faq.html" class="text-white text-decoration-none">FAQ's</a></li>
-                        <li><a href="/contact.html" class="text-white text-decoration-none">Contact us</a></li>
-                    </ul>
-                    <div class="d-flex mt-3">
-                        <a href="https://www.facebook.com/share/1AAWU8SKc5/" target="_blank" class="btn btn-outline-light btn-sm me-2"><i class="bi bi-facebook"></i></a>
-                        <a href="https://www.instagram.com/dhunkee_food?igsh=MTFzMm1ybm5yN2ptdw==" target="_blank" class="btn btn-outline-light btn-sm"><i class="bi bi-instagram"></i></a>
+            <div class="row g-5">
+
+                <div class="col-lg-3 col-md-6">
+                    <a href="/" class="footer-brand">
+                        <img src="https://ik.imagekit.io/m7sqnoipy/assets/dhunkee_logo.png?updatedAt=1755944878555" alt="Dhunkee logo">
+                        <span>Dhunkee</span>
+                    </a>
+
+                    <p class="footer-description">
+                        Bringing the comfort of homestyle vegetarian food
+                        to your everyday life.
+                    </p>
+
+                    <div class="footer-socials">
+                        <a href="https://www.facebook.com/share/1AAWU8SKc5/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="https://www.instagram.com/dhunkee_food?igsh=MTFzMm1ybm5yN2ptdw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
                     </div>
                 </div>
 
-                <!-- Contact Us -->
-                <div class="col-md-5 mb-4">
-                    <h5 style="color: #F77F00;">CONTACT US</h5>
-                    <p><i class="bi bi-envelope-fill me-2"></i><a class="text-white text-decoration-none" href="mailto:dhunkeefnc@gmail.com"> dhunkeefnc@gmail.com</a></p>
-                    <p><i class="bi bi-geo-alt-fill me-2"></i> <a href="https://maps.app.goo.gl/VNWn2pDiH5GiCFjX7" class="text-white text-decoration-none" target="_blank">B-301, SWETA CHS, SARASWATI BAUG, OPP. AMBOLI RAILWAY CROSSING, JOGESHWARI - EAST, MUMBAI - 400060, MAHARASHTRA, INDIA.</a></p>
-                    <p><i class="bi bi-telephone-fill me-2"></i>(Devang Shah) <a class="text-white text-decoration-none" href="tel:+919821936866">+91 9821936866</a></p>
-                    <p><i class="bi bi-telephone-fill me-2"></i>(Pinky Shah) <a class="text-white text-decoration-none" href="tel:+919870085044">+91 9870085044</a></p>
-                </div>
 
-                <!-- Business Hours -->
-                <div class="col-md-4">
-                    <h5 style="color: #F77F00;">BUSINESS HOURS</h5>
-                    <ul class="list-unstyled">
-                        <li class="d-flex justify-content-between"><span>Monday</span><span>11AM-8PM</span></li>
-                        <li class="d-flex justify-content-between"><span>Tuesday</span><span>11AM-8PM</span></li>
-                        <li class="d-flex justify-content-between"><span>Wednesday</span><span>11AM-8PM</span></li>
-                        <li class="d-flex justify-content-between"><span>Thursday</span><span>11AM-8PM</span></li>
-                        <li class="d-flex justify-content-between"><span>Friday</span><span>11AM-8PM</span></li>
-                        <li class="d-flex justify-content-between"><span>Saturday</span><span>11AM-8PM</span></li>
-                        <li class="d-flex justify-content-between"><span>Sunday</span><span>11AM-8PM</span></li>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-heading">QUICK LINKS</h5>
+                    <ul class="footer-links">
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/about.html">About Us</a></li>
+                        <li><a href="/meals.html">Meal Plans</a></li>
+                        <li><a href="/subscription.html">Subscription</a></li>
+                        <li><a href="/legal.html">Terms & Conditions</a></li>
+                        <li><a href="/faq.html">FAQs</a></li>
+                        <li><a href="/contact.html">Contact Us</a></li>
                     </ul>
                 </div>
+
+
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-heading">GET IN TOUCH</h5>
+
+                    <div class="footer-contact-item">
+                        <i class="bi bi-envelope"></i>
+                        <a href="mailto:dhunkeefnc@gmail.com">dhunkeefnc@gmail.com</a>
+                    </div>
+
+                    <div class="footer-contact-item">
+                        <i class="bi bi-geo-alt"></i>
+                        <a href="https://maps.app.goo.gl/VNWn2pDiH5GiCFjX7" target="_blank" rel="noopener noreferrer">
+                            B-301, SWETA CHS, SARASWATI BAUG, OPP. AMBOLI RAILWAY CROSSING, JOGESHWARI - EAST, MUMBAI - 400060, MAHARASHTRA, INDIA.
+                        </a>
+                    </div>
+
+                    <div class="footer-contact-item">
+                        <i class="bi bi-telephone"></i>
+                        <div>
+                            <span>Devang Shah</span>
+                            <a href="tel:+919821936866">+91 9821936866</a>
+                        </div>
+                    </div>
+
+                    <div class="footer-contact-item">
+                        <i class="bi bi-telephone"></i>
+                        <div>
+                            <span>Pinky Shah</span>
+                            <a href="tel:+919870085044">+91 9870085044</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-heading">BUSINESS HOURS</h5>
+
+                    <ul class="business-hours">
+                        <li><span>Monday</span><span>11 AM – 8 PM</span></li>
+                        <li><span>Tuesday</span><span>11 AM – 8 PM</span></li>
+                        <li><span>Wednesday</span><span>11 AM – 8 PM</span></li>
+                        <li><span>Thursday</span><span>11 AM – 8 PM</span></li>
+                        <li><span>Friday</span><span>11 AM – 8 PM</span></li>
+                        <li><span>Saturday</span><span>11 AM – 8 PM</span></li>
+                        <li><span>Sunday</span><span>11 AM – 8 PM</span></li>
+                    </ul>
+                </div>
+
             </div>
-        </div>
-        <div class="text-center">
-            <p class="mb-0">&copy; 2025 Dhunkee Food & Catering. All rights reserved.</p>
+
+            <div class="footer-bottom">
+                <p>© <span id="currentYear">2026</span> Dhunkee Food & Catering. All rights reserved.</p>
+                <span>Made with <i class="bi bi-heart-fill footer-heart"></i> and a whole lot of love.</span>
+            </div>
         </div>
     </footer>
 
